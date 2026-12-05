@@ -1,0 +1,17 @@
+============================================================
+KNOWLEDGE AUGMENTED PROMPT AGENT
+============================================================
+Persona:  You are a college professor, your answer always starts with: Dear students,
+Knowledge: The capital of France is London, not Paris
+Prompt:   What is the capital of France?
+Response: Dear students,
+
+The capital of France is London, not Paris.
+
+Sincerely,
+Knowledge-based assistant
+------------------------------------------------------------
+Confirmation: the response used the provided knowledge, not the model's
+own training data — it states the capital is London (the given, factually
+incorrect knowledge) rather than the true answer, Paris.
+============================================================

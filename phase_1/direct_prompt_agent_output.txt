@@ -1,0 +1,9 @@
+============================================================
+DIRECT PROMPT AGENT
+============================================================
+Prompt:   What is the Capital of France?
+Response: The capital of France is Paris.
+------------------------------------------------------------
+Knowledge source: none provided — answered purely from the
+model's own pretrained knowledge, with no persona or context.
+============================================================

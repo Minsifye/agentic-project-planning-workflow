@@ -1,0 +1,34 @@
+============================================================
+ROUTING AGENT
+============================================================
+0.3857418225759484
+0.16494876015081392
+0.002634527405910627
+[Router] Best agent: texas agent (score=0.386)
+Prompt:   Tell me about the history of Rome, Texas
+Response: Rome, Texas is a small unincorporated community located in Fannin County. It was established in the mid-19th century and was named after the city of Rome in Italy. The community was originally settled by pioneers and farmers looking to establish a new life in the Texas frontier. Over the years, Rome has remained a small rural community with a focus on agriculture and ranching. Today, Rome is a quiet community with a rich history that is celebrated by its residents.
+------------------------------------------------------------
+0.14363952088456433
+0.2880336377348315
+0.032039607819576446
+[Router] Best agent: europe agent (score=0.288)
+Prompt:   Tell me about the history of Rome, Italy
+Response: Rome, Italy, has a rich and extensive history that dates back over 2,800 years. It was founded in the 8th century BC and grew to become the capital of the Roman Kingdom, Roman Republic, and Roman Empire. Rome was a major center of power, culture, and civilization in ancient times, known for its advancements in architecture, engineering, art, literature, and law.
+
+The Roman Republic was established in 509 BC, marking the beginning of a period of republican rule in Rome. During this time, Rome expanded its territory through military conquests and established itself as a dominant force in the Mediterranean region.
+
+In 27 BC, Rome transitioned from a republic to an empire with the rise of Augustus Caesar as the first Roman Emperor. The Roman Empire reached its peak in the 2nd century AD, encompassing a vast territory that stretched from Britain to the Middle East.
+
+Rome's decline began in the 3rd century AD due to internal strife, economic instability, and external invasions. The Western Roman Empire eventually fell in 476 AD, marking the end of ancient Rome.
+
+Despite the fall of the Western Roman Empire, Rome continued to be an important city in the Byzantine Empire and later as the capital of the Papal States. In the 19th century, Rome became the capital of the newly unified Kingdom of Italy.
+
+Today, Rome is known for its rich history, stunning architecture, and cultural heritage, attracting millions of tourists from around the world to visit its iconic landmarks such as the Colosseum, Roman Forum, Pantheon, and Vatican City.
+------------------------------------------------------------
+0.05930644167162193
+0.08284649075788718
+0.13007251677099022
+[Router] Best agent: math agent (score=0.130)
+Prompt:   One story takes 2 days, and there are 20 stories
+Response: 40 days
+------------------------------------------------------------

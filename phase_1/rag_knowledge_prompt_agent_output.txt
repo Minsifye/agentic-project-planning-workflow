@@ -1,0 +1,59 @@
+[chunk_text] input length: 3898 chars, chunk_size=500, chunk_overlap=200
+[chunk_text] created 13 chunks, writing to chunks-20260915_213039_cce40407.csv
+[chunk_text] chunk file written.
+[calculate_embeddings] embedding 13 chunks sequentially...
+[calculate_embeddings] chunk 1/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 2/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 3/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 4/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 5/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 6/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 7/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 8/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 9/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 10/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 11/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 12/13
+[get_embedding] requesting embedding for 500 chars...
+[get_embedding] done.
+[calculate_embeddings] chunk 13/13
+[get_embedding] requesting embedding for 298 chars...
+[get_embedding] done.
+[calculate_embeddings] wrote embeddings-20260915_213039_cce40407.csv
+[find_prompt_in_knowledge] embedding prompt...
+[get_embedding] requesting embedding for 43 chars...
+[get_embedding] done.
+[find_prompt_in_knowledge] loading embeddings-20260915_213039_cce40407.csv
+[find_prompt_in_knowledge] scoring similarity against 13 chunks...
+[find_prompt_in_knowledge] best match score=0.667
+[find_prompt_in_knowledge] requesting chat completion...
+============================================================
+RAG KNOWLEDGE PROMPT AGENT
+============================================================
+Prompt:   What is the podcast that Clara hosts about?
+Response: Dear students, Clara hosts a podcast called "Crosscurrents" that explores the intersection of science, culture, and ethics. Each week, she interviews researchers, engineers, artists, and activists to delve into various topics related to these fields.
+============================================================
+[cleanup] removed chunks-20260915_213039_cce40407.csv
+[cleanup] removed embeddings-20260915_213039_cce40407.csv
